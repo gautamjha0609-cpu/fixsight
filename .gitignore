@@ -13,6 +13,9 @@ __pycache__/
 # Large Machine Learning Models (YOLO Weights)
 *.pt
 
+# Backend Logs
+backend/logs/
+
 # Local Telemetry CSV Logs & Databases
 *.csv
 !backend/hazards.csv # Keep predefined configuration hazards list if tracked, otherwise ignore all generated logs
