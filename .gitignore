@@ -1,29 +1,64 @@
-# Environment Files
+# ─── Environment & Secrets ───────────────────────────────────────────────────
 .env
+env
 .env*.local
 .env.local
+backend/env
 
-# Python / Virtual Environments
+# ─── Python ──────────────────────────────────────────────────────────────────
 venv/
 .venv/
 __pycache__/
 *.py[cod]
 *$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
 
-# Large Machine Learning Models (YOLO Weights)
+# ─── Large ML Models ─────────────────────────────────────────────────────────
 *.pt
+*.pth
+*.onnx
+*.weights
 
-# Backend Logs
+# ─── Backend Logs ────────────────────────────────────────────────────────────
 backend/logs/
 
-# Local Telemetry CSV Logs & Databases
+# ─── Local Data / CSV Logs ───────────────────────────────────────────────────
 *.csv
-!backend/hazards.csv # Keep predefined configuration hazards list if tracked, otherwise ignore all generated logs
+!backend/hazards.csv
 
-# Editor & System Files
+# ─── Node / React Native / Expo ──────────────────────────────────────────────
+node_modules/
+.expo/
+frontend/.expo/
+frontend/node_modules/
+*.lock
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ─── Android Build ───────────────────────────────────────────────────────────
+frontend/android/.gradle/
+frontend/android/build/
+frontend/android/app/build/
+frontend/modules/ar-session/android/.gradle/
+frontend/modules/ar-session/android/build/
+*.apk
+*.aab
+
+# ─── iOS Build ───────────────────────────────────────────────────────────────
+frontend/ios/build/
+frontend/ios/Pods/
+*.ipa
+*.xcworkspace/
+
+# ─── Editor & System Files ───────────────────────────────────────────────────
 .vscode/
 .idea/
 .DS_Store
+Thumbs.db
 *.suo
 *.ntvs*
 *.njsproj
